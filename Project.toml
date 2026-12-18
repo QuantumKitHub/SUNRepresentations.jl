@@ -24,7 +24,7 @@ SUNRepresentationsLatexifyExt = "Latexify"
 [compat]
 Aqua = "0.8"
 Combinatorics = "1"
-Latexify = "0.16"
+Latexify = "0.16, 0.17"
 LinearAlgebra = "1"
 MemoizationKit = "0.1.1"
 Preferences = "1.2"
